@@ -1,0 +1,1 @@
+![diagram application hierarchy](https://github.com/dmitry-nizovsky/angular-guideline/blob/main/docs/diagrams/application-hierarchy.png)in progress
