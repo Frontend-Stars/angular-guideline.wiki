@@ -3,4 +3,4 @@
 - **Resource** - ({Name}Resource) - the entity in which we execute requests to resources in order to receive any data or send it, often this will be API.
 - **Form** - ({Name}Form) - forms are usually used by everyone in a component, but I think that it is better to put them in a separate service so it is easier to reuse and test them.
 - **Mapper** - ({Name}Mapper) - the entity where we describe converting data from one format to another.
-- **Repository/Store** - ({Name}Repository/Store) - entity for storing and retrieving data from local storage.
+- **Repository/Store** - ({Name}Repository/Store) - entity for storing and retrieving data from storage.
