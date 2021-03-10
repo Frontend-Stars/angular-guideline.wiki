@@ -4,7 +4,7 @@ Angular 2 use Zone.js for run search changes in components.
 But you should always think when create new component how many async action do your component and if you have many async action you should move this async action to out of zone.
 
 example:
-`
+```
 constructor(
     private zone: NgZone
 ) {}
@@ -12,7 +12,7 @@ constructor(
 ngOnInit(): void {
   this.zone.runOutsideAngular(() => { /* async code here */ });
 }
-`
+```
 
 _more detail about zone.js you can find to link below._
 
