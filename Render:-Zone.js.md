@@ -6,7 +6,7 @@ But you should always think when create new component how many async action do y
 example:
 ```
 constructor(
-    private zone: NgZone
+  private zone: NgZone
 ) {}
 
 ngOnInit(): void {
