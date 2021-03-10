@@ -1,4 +1,4 @@
-* Change Detection (link in todo)
+* Change Detection Strategy (link in todo)
 * Zone.js (link in todo)
 * Performance Checklist (link in todo)
 
