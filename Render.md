@@ -3,5 +3,3 @@
 * Performance Checklist (link in todo)
 
 in progress
-
-Sponsored by [lineate.com](lineate.com)
