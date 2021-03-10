@@ -1,4 +1,4 @@
-* Change Detection Strategy (link in todo)
+* [Change Detection Strategy](https://github.com/Frontend-Stars/angular-guideline/wiki/Render:-Change-Detection-Strategy)
 * Zone.js (link in todo)
 * Performance Checklist (link in todo)
 
