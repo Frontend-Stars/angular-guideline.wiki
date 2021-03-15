@@ -12,3 +12,6 @@ Simple diagram show to you how to do change detection in this case (*):
 ![change detection hierarchy partial tree](https://github.com/Frontend-Stars/angular-guideline/blob/main/docs/diagrams/change-detection-partial.png)
 
 _(*) - but angular has one important feature, hooks (AfterContentChecked, AfterViewChecked, DoCheck) will be called in any case, no matter what strategy you use (you should be careful when using them)_
+
+## If you only want to update one component when data changes
+You will have to avoid zone.js for this
