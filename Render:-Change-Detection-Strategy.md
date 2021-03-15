@@ -11,4 +11,4 @@ Your components with this strategy should get parameters on inputs with new link
 Simple diagram show to you how to do change detection in this case (*):
 ![change detection hierarchy partial tree](https://github.com/Frontend-Stars/angular-guideline/blob/main/docs/diagrams/change-detection-partial.png)
 
-_(*) - but angular has one important feature, hooks will be called in any case, no matter what strategy you use_
+_(*) - but angular has one important feature, hooks (AfterContentChecked, AfterViewChecked, DoCheck) will be called in any case, no matter what strategy you use (you should be careful when using them)_
