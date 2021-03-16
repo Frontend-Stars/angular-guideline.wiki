@@ -1,3 +1,4 @@
+# Table of contents
 * [Change Detection Strategy](https://github.com/Frontend-Stars/angular-guideline/wiki/Render#change-detection-strategy)
 * [Zone.js](https://github.com/Frontend-Stars/angular-guideline/wiki/Render#zonejs)
 * [Performance Checklist](https://github.com/Frontend-Stars/angular-guideline/wiki/Render#performance-checklist)
